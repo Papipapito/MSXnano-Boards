@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "msxnano_carrier")(type "KiCad")(uri "C:/Users/alber/proyectosAI/msx/MSXnano-Boards/carrier/libs/msxnano_carrier.pretty")(options "")(descr ""))
+)

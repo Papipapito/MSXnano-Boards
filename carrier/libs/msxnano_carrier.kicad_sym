@@ -1,0 +1,895 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (symbol "TangNano20K"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "TangNano20K"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "msxnano_carrier:TangNano20K_Socket"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Sipeed Tang Nano 20K on a 2x20 socket (rows 20.32 mm). A row = 5V row, B row = LED row, pin 1 = USB-C end, pin 20 = HDMI end. Names per Sipeed datasheet V1.3."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "tang nano 20k sipeed fpga socket"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "TangNano20K_0_1"
+      (rectangle
+        (start -12.7 27.94)
+        (end 12.7 -27.94)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "TangNano20K_1_1"
+      (pin passive line
+        (at -15.24 24.13 0)
+        (length 2.54)
+        (name "73"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 21.59 0)
+        (length 2.54)
+        (name "74"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 19.05 0)
+        (length 2.54)
+        (name "75/BL616"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 16.51 0)
+        (length 2.54)
+        (name "85/SD_D1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 13.97 0)
+        (length 2.54)
+        (name "77"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 11.43 0)
+        (length 2.54)
+        (name "15/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 8.89 0)
+        (length 2.54)
+        (name "16/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 6.35 0)
+        (length 2.54)
+        (name "27/UART_TX"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 3.81 0)
+        (length 2.54)
+        (name "28/UART_RX"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 1.27 0)
+        (length 2.54)
+        (name "25/CEC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 2.54)
+        (name "26/HPD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -3.81 0)
+        (length 2.54)
+        (name "29/TURBO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -6.35 0)
+        (length 2.54)
+        (name "30"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B13"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -8.89 0)
+        (length 2.54)
+        (name "31/KBD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B14"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -11.43 0)
+        (length 2.54)
+        (name "17/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B15"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -13.97 0)
+        (length 2.54)
+        (name "20/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B16"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -16.51 0)
+        (length 2.54)
+        (name "19/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B17"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -15.24 -19.05 0)
+        (length 2.54)
+        (name "18/LED"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B18"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at -15.24 -21.59 0)
+        (length 2.54)
+        (name "3V3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B19"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -15.24 -24.13 0)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "B20"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 15.24 24.13 180)
+        (length 2.54)
+        (name "5V"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 15.24 21.59 180)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 19.05 180)
+        (length 2.54)
+        (name "76/BL616"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 16.51 180)
+        (length 2.54)
+        (name "80/SD_D2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 13.97 180)
+        (length 2.54)
+        (name "42"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 11.43 180)
+        (length 2.54)
+        (name "41"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 8.89 180)
+        (length 2.54)
+        (name "56/I2S"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 6.35 180)
+        (length 2.54)
+        (name "54/I2S"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 3.81 180)
+        (length 2.54)
+        (name "51/AMP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 2.54)
+        (name "48"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -1.27 180)
+        (length 2.54)
+        (name "55/I2S"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -3.81 180)
+        (length 2.54)
+        (name "49/LCD_BL"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -6.35 180)
+        (length 2.54)
+        (name "86/BL616"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A13"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -8.89 180)
+        (length 2.54)
+        (name "79/RGB"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A14"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 15.24 -11.43 180)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A15"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 15.24 -13.97 180)
+        (length 2.54)
+        (name "3V3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A16"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -16.51 180)
+        (length 2.54)
+        (name "72"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A17"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -19.05 180)
+        (length 2.54)
+        (name "71"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A18"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -21.59 180)
+        (length 2.54)
+        (name "53/DDC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A19"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 15.24 -24.13 180)
+        (length 2.54)
+        (name "52/DDC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "A20"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "RP2040_Zero"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "RP2040_Zero"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "msxnano_carrier:RP2040_Zero_Socket"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.waveshare.com/wiki/RP2040-Zero"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Waveshare RP2040-Zero / RP2350-Zero on a 2x(1x9) socket (rows 15.24 mm). Pin 1 = 5V at the USB-C end. Only the 18 side pads; the 5 far-end pads (GP9-13) are not socketed."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "rp2040 rp2350 zero waveshare socket"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "RP2040_Zero_0_1"
+      (rectangle
+        (start -10.16 13.97)
+        (end 10.16 -13.97)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "RP2040_Zero_1_1"
+      (pin power_in line
+        (at -12.7 10.16 0)
+        (length 2.54)
+        (name "5V"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -12.7 7.62 0)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at -12.7 5.08 0)
+        (length 2.54)
+        (name "3V3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 2.54 0)
+        (length 2.54)
+        (name "GP29"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 0 0)
+        (length 2.54)
+        (name "GP28"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 -2.54 0)
+        (length 2.54)
+        (name "GP27"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 -5.08 0)
+        (length 2.54)
+        (name "GP26"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 -7.62 0)
+        (length 2.54)
+        (name "GP15"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 -10.16 0)
+        (length 2.54)
+        (name "GP14"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 10.16 180)
+        (length 2.54)
+        (name "GP0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 7.62 180)
+        (length 2.54)
+        (name "GP1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 5.08 180)
+        (length 2.54)
+        (name "GP2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 2.54 180)
+        (length 2.54)
+        (name "GP3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "13"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 0 180)
+        (length 2.54)
+        (name "GP4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "14"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 -2.54 180)
+        (length 2.54)
+        (name "GP5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "15"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 -5.08 180)
+        (length 2.54)
+        (name "GP6"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "16"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 -7.62 180)
+        (length 2.54)
+        (name "GP7"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "17"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 12.7 -10.16 180)
+        (length 2.54)
+        (name "GP8"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "18"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "LM66100"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "LM66100"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "TI LM66100 ideal diode, SC-70-6 (DCK). Tie CE to VOUT for reverse-current blocking; ST to GND if unused."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "ideal diode oring lm66100"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "LM66100_0_1"
+      (rectangle
+        (start -7.62 5.08)
+        (end 7.62 -5.08)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "LM66100_1_1"
+      (pin power_in line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "VIN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "~{CE}"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 -7.62 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 10.16 2.54 180)
+        (length 2.54)
+        (name "VOUT"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 10.16 -2.54 180)
+        (length 2.54)
+        (name "~{ST}"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 0 7.62 270)
+        (length 2.54)
+        (name "NC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "CH213K"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "CH213K"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.wch-ic.com/products/CH213.html"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "WCH CH213K 5V/0.5A ideal diode with current limit (1.05-1.6 A) and foldback, SOT-23-3. Pin 1 GND, 2 VO, 3 VI. Needs 0.1-10 uF at VO."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "ideal diode ch213 wch current limit"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "CH213K_0_1"
+      (rectangle
+        (start -5.08 3.81)
+        (end 5.08 -3.81)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "CH213K_1_1"
+      (pin power_in line
+        (at -7.62 0 0)
+        (length 2.54)
+        (name "VI"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "VO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 -6.35 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+)

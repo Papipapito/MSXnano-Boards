@@ -1,0 +1,231 @@
+(footprint "RP2040_Zero_Socket"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Socket for Waveshare RP2040-Zero / RP2350-Zero: two 1x9 female headers, rows 15.24 mm apart, 2.54 mm pitch. Pad 1 = 5V at the USB-C end (top, -Y). Module outline 18 x 23.5 mm centred on the pad array.")
+  (tags "rp2040 rp2350 zero socket waveshare")
+
+  (property "Reference" "REF**" (at 0 -13.5 0)
+    (layer "F.SilkS")
+    (uuid "fc3f0db4-692d-4e36-8009-5ce7646c302c")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "RP2040_Zero_Socket" (at 0 13.5 0)
+    (layer "F.Fab")
+    (uuid "07ced453-fc43-4271-9d0a-5960f754ec52")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "f95df4de-77c5-441d-b618-5e6f95264e72")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -9.5 -12.25)
+    (end 9.5 12.25)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "4a4ec664-bcbc-44cb-9af5-10df40120678")
+  )
+
+  (fp_rect
+    (start -9 -11.75)
+    (end 9 11.75)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "4dd3bb04-7b33-40aa-877f-49329de8d65f")
+  )
+
+  (fp_rect
+    (start -9 -11.75)
+    (end 9 11.75)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "49a4f8ee-b59b-49d8-8b9d-2f5483cb6a08")
+  )
+
+  (pad "1" thru_hole rect
+    (at -7.62 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "80fcdcc2-3a0a-4c3f-ad0b-55798cdbbff6")
+  )
+
+  (pad "2" thru_hole circle
+    (at -7.62 -7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "16b96b42-08a4-4ad5-abc3-ae51341bb04b")
+  )
+
+  (pad "3" thru_hole circle
+    (at -7.62 -5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "089e7819-ab6b-490d-931c-928ded0b4bae")
+  )
+
+  (pad "4" thru_hole circle
+    (at -7.62 -2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "b054bc53-1e59-4b15-af83-b11edd13bf86")
+  )
+
+  (pad "5" thru_hole circle
+    (at -7.62 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "6b0d8c38-8d50-4beb-9105-345726e5442a")
+  )
+
+  (pad "6" thru_hole circle
+    (at -7.62 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8db70bb5-fc2c-4370-a18b-a3af885d992e")
+  )
+
+  (pad "7" thru_hole circle
+    (at -7.62 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "fbaddfc1-566f-4b1b-a1ac-2f8b1f16c9fd")
+  )
+
+  (pad "8" thru_hole circle
+    (at -7.62 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "6dd22546-7472-42d6-9512-8a5a32d8a760")
+  )
+
+  (pad "9" thru_hole circle
+    (at -7.62 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f7be9ff4-2e3c-4cec-9b8b-b798474831f3")
+  )
+
+  (pad "10" thru_hole circle
+    (at 7.62 -10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2a245894-c0dd-45f6-9493-6e05b8103aa7")
+  )
+
+  (pad "11" thru_hole circle
+    (at 7.62 -7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "0e054f71-cd9b-4bf8-9861-6ce8cb70ee2a")
+  )
+
+  (pad "12" thru_hole circle
+    (at 7.62 -5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ba2f735d-3676-4561-9e20-8dcb238295c6")
+  )
+
+  (pad "13" thru_hole circle
+    (at 7.62 -2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "90066dfd-e67f-4ac8-a3a5-ca62a1a25c3f")
+  )
+
+  (pad "14" thru_hole circle
+    (at 7.62 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "bbeb1bbe-eff9-4ad5-a555-7c021fe4c6a6")
+  )
+
+  (pad "15" thru_hole circle
+    (at 7.62 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "5dccb6bf-e588-49f3-8598-d5caf68f9fdf")
+  )
+
+  (pad "16" thru_hole circle
+    (at 7.62 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ba79cc62-ba81-47c0-8aa2-225be482df6f")
+  )
+
+  (pad "17" thru_hole circle
+    (at 7.62 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8da446fc-3777-4c16-b674-afaaf290bfaf")
+  )
+
+  (pad "18" thru_hole circle
+    (at 7.62 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "17c0de4f-0bd4-4771-bc7a-94698365e103")
+  )
+
+  (fp_line
+    (start -4.5 -11.75)
+    (end 4.5 -11.75)
+    (stroke (width 0.6) (type default))
+    (layer "F.SilkS")
+    (uuid "d48e56be-1c3c-4a13-b3cd-d5249f5acaa1")
+  )
+  (fp_text user "USB-C"
+    (at 0 -9.5 0)
+    (layer "F.SilkS")
+    (uuid "faa09274-3d39-4637-a137-16b723d8da0e")
+    (effects (font (size 0.8 0.8) (thickness 0.15)))
+  )
+  (fp_text user "RP2040-ZERO"
+    (at 0 0 90)
+    (layer "F.SilkS")
+    (uuid "40a6f05e-9dd1-453d-87d1-bce4470a3e48")
+    (effects (font (size 1.2 1.2) (thickness 0.15)))
+  )
+  (fp_text user "5V"
+    (at -7.62 -12.9 0)
+    (layer "F.SilkS")
+    (uuid "2cc4f8f2-3460-4fe5-967f-97baa792008d")
+    (effects (font (size 0.7 0.7) (thickness 0.15)))
+  )
+  (model "${KIPRJMOD}/libs/3d/zero_socket_headers.wrl"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+  (model "${KIPRJMOD}/libs/3d/zero_mock.wrl"
+    (offset (xyz 0 0 11.0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

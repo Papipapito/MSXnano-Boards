@@ -7,3 +7,4 @@ fp-info-cache
 _*
 ruvector.db
 *.db
+*.kicad_prl
