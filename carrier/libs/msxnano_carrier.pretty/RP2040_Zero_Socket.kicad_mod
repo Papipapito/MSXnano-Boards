@@ -23,12 +23,20 @@
   )
 
   (fp_rect
-    (start -9.5 -12.25)
-    (end 9.5 12.25)
+    (start -9.2 -12.4)
+    (end -6.0 12.4)
     (stroke (width 0.05) (type default))
     (fill none)
     (layer "F.CrtYd")
     (uuid "4a4ec664-bcbc-44cb-9af5-10df40120678")
+  )
+  (fp_rect
+    (start 6.0 -12.4)
+    (end 9.2 12.4)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "5b1c0d2e-7a3f-4c8e-9d61-2f0e4b7a9c31")
   )
 
   (fp_rect

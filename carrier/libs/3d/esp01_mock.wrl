@@ -1,0 +1,18 @@
+#VRML V2.0 utf8
+# ESP-01S mock-up lying flat on the socket: PCB 14.6 x 24.9 x 1.0 mm at z 11..12 mm, body extending towards board-local -y (VRML +y). Units: 1 = 2.54 mm.
+Transform {
+  translation 1.457 3.27 4.528
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.05 0.25 0.12 shininess 0.3 } } geometry Box { size 5.756 9.81 0.394 } } ]
+}
+Transform {
+  translation 1.457 2.2 4.92
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 shininess 0.2 } } geometry Box { size 2.0 2.0 0.39 } } ]
+}
+Transform {
+  translation 1.457 4.6 4.92
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 shininess 0.2 } } geometry Box { size 1.6 1.6 0.39 } } ]
+}
+Transform {
+  translation 1.457 7.2 4.85
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.75 0.7 0.55 shininess 0.4 } } geometry Box { size 4.6 1.6 0.25 } } ]
+}

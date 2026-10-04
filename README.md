@@ -39,7 +39,7 @@ Instead of hanging an external dock off the board with loose wires, these boards
 |-------|------------|--------|
 | [**dock20k**](dock20k/) | Tang Nano 20K carrier: **M0S (BL616)** companion + **FE1.1s** 4-port USB hub (2×USB-A + 2×USB-C) + **ESP32-C6** WiFi (UNAPI). Single USB-C power in. | Schematic ERC 0 · PCB routed (DRC 0) · **not yet fabricated** |
 | [**rpi3-compatible**](rpi3-compatible/) | **Raspberry Pi 3 form factor (85×56 mm, 4-layer).** Fully modular: plug-in **Raspberry Pi Pico (RP2040)** USB companion + **ESP-01S** WiFi + **FE1.1s** hub. No soldered BL616/ESP32 — nothing exotic to source. | PCB routed (DRC 0 electrical) · **JLCPCB fab package ready** · not fabricated |
-| [**carrier**](carrier/) | **MSXnano v2.0 carrier, RPi3 size, minimal.** Tang Nano 20K + RP2040-Zero (or RP2350-Zero) in sockets, **2×USB-A on two Pico-PIO-USB root ports (no hub chip)**, USB-C 5 V in, 1×6 link to the ESP32-C6 screen. 2 layers, ~30 SMD parts. Made by MSX Barcelona. | ERC 0 · DRC 0 · JLCPCB fab package · **not yet fabricated**; needs the PIO-USB firmware |
+| [**carrier**](carrier/) | **MSXnano v2.0 carrier, RPi3 size, minimal.** Tang Nano 20K + RP2040-Zero (or RP2350-Zero) in sockets, **2×USB-A at the rear + 1 internal USB-A (for a keyboard inside a case) on three Pico-PIO-USB root ports (no hub chip)**, USB-C 5 V in, 1×6 link to the ESP32-C6 screen or a socket for an ESP-01S (WiFi only). 2 layers, ~45 SMD parts. Made by MSX Barcelona. | ERC 0 · DRC 0 · JLCPCB fab package · **not yet fabricated**; needs the PIO-USB firmware |
 
 ### rpi3-compatible highlights
 
@@ -75,7 +75,7 @@ En lugar de colgar un dock externo con cables sueltos, estas placas **integran u
 |-------|--------|--------|
 | [**dock20k**](dock20k/) | Portadora del Tang Nano 20K: companion **M0S (BL616)** + hub USB **FE1.1s** de 4 puertos (2×USB-A + 2×USB-C) + WiFi **ESP32-C6** (UNAPI). Entrada única de 5 V por USB-C. | Esquemático ERC 0 · PCB rutada (DRC 0) · **sin fabricar aún** |
 | [**rpi3-compatible**](rpi3-compatible/) | **Formato Raspberry Pi 3 (85×56 mm, 4 capas).** Totalmente modular: **Raspberry Pi Pico (RP2040)** enchufable como companion USB + **ESP-01S** WiFi + hub **FE1.1s**. Sin BL616/ESP32 soldados — nada raro que abastecer. | PCB rutada (DRC 0 eléctricos) · **paquete de fabricación JLCPCB listo** · sin fabricar |
-| [**carrier**](carrier/) | **Portadora del MSXnano v2.0, tamaño RPi3, mínima.** Tang Nano 20K + RP2040-Zero (o RP2350-Zero) en zócalos, **2×USB-A con dos root ports de Pico-PIO-USB (sin chip hub)**, 5 V por USB-C, enlace 1×6 a la pantalla ESP32-C6. 2 capas, ~30 SMD. Creada por MSX Barcelona. | ERC 0 · DRC 0 · paquete JLCPCB · **sin fabricar**; necesita el firmware PIO-USB |
+| [**carrier**](carrier/) | **Portadora del MSXnano v2.0, tamaño RPi3, mínima.** Tang Nano 20K + RP2040-Zero (o RP2350-Zero) en zócalos, **2×USB-A traseros + 1 USB-A interno (para el teclado de una caja) con tres root ports de Pico-PIO-USB (sin chip hub)**, 5 V por USB-C, enlace 1×6 a la pantalla ESP32-C6 o zócalo para un ESP-01S (solo WiFi). 2 capas, ~45 SMD. Creada por MSX Barcelona. | ERC 0 · DRC 0 · paquete JLCPCB · **sin fabricar**; necesita el firmware PIO-USB |
 
 ### Claves de rpi3-compatible
 
