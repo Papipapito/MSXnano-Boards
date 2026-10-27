@@ -1,4 +1,4 @@
-"""Genera los ficheros de fabricacion de la portadora MSXnano (rev B) para JLCPCB.
+"""Genera los ficheros de fabricacion de la Placa MSXnano (rev B) para JLCPCB.
 
     gerbers + taladros (ZIP), BOM y CPL, con las correcciones del CPL comprobadas en la vista previa de JLCPCB.
 
